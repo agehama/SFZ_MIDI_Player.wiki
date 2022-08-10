@@ -22,6 +22,9 @@ opcode list: https://sfzformat.com/opcodes/
 |  pitch_keycenter  |  v0.1.0  |
 |  rt_decay  |  v0.1.0  |
 |  sample  |  v0.1.0  |
+|  sw_hikey |  [#18](../pull/18)  |
+|  sw_last |  [#18](../pull/18)  |
+|  sw_lokey |  [#18](../pull/18)  |
 |  trigger  |  v0.1.0 (Attack only)  |
 |  tune  |  v0.1.0  |
 |  volume  |  v0.1.0  |
@@ -32,6 +35,7 @@ opcode list: https://sfzformat.com/opcodes/
 | ---- | ---- |
 |  default_path  |  [#4](../pull/4)  |
 |  #define  |  [#4](../pull/4)  |
+|  sw_default |  [#18](../pull/18)  |
 
 ## ARIA
 
